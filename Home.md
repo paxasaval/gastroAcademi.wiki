@@ -1,7 +1,9 @@
 # GastroAcademi
 
-## Descripcion
+## Descripción
 
+Es una plataforma web la cual presenta una interfaz amigable divida en 4 secciones principales, las tres primeras secciones nos muestran: Técnicas culinarias, Métodos de cocción y Métodos de preservación, la cuarta sección muestra un buscador que permite filtrar recetas por: nombre, ingredientes, Técnicas culinarias, Métodos de cocción y Métodos de preservación.  
+En la presentación de la receta se da la opción de calcular la cantidad de ingredientes dependiendo de la cantidad de comensales. 
 ## Casos de Uso
 ![casos de uso](https://media.discordapp.net/attachments/509747639839883267/928389633765687336/unknown.png)
 
